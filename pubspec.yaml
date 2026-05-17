@@ -1,0 +1,20 @@
+name: t_text_token
+description: A powerful and ultra-responsive typography framework for Flutter using design tokens and text extensions.
+version: 1.0.0
+homepage: https://github.com/Taim-Amer/t_text_token.git
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
